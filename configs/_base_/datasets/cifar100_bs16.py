@@ -19,8 +19,8 @@ test_pipeline = [
 ]
 
 train_dataloader = dict(
-    batch_size=16,
-    num_workers=2,
+    batch_size=64,
+    num_workers=6,
     dataset=dict(
         type=dataset_type,
         data_prefix='data/cifar100',
@@ -30,8 +30,8 @@ train_dataloader = dict(
 )
 
 val_dataloader = dict(
-    batch_size=16,
-    num_workers=2,
+    batch_size=64,
+    num_workers=6,
     dataset=dict(
         type=dataset_type,
         data_prefix='data/cifar100/',
